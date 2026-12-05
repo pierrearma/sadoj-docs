@@ -40,9 +40,9 @@
           <li>Accepter les nouveaux membres</li>
         </ul>
       </td>
-      <td style="text-align: center;">7 (7 voulu)</td>
+      <td style="text-align: center;">6 (7 voulu)</td>
       <td style="text-align: center;">Pierre</td>
-      <td style="text-align: center;">Pierre, Dylan51, Valdum, Mentalomane, Spen82, XanderTV, Roni</td>
+      <td style="text-align: center;">Pierre, Dylan51, Valdum, Mentalomane, XanderTV, Roni</td>
       <td style="text-align: center;">Vote des membres de la commu <br><br><strong>3 mois d'ancienneté dans la communauté</td>
     </tr>
    <tr>
@@ -249,9 +249,9 @@
           <li>Traitement des situations juridiques particulières</li>
         </ul>
       </td>
-      <td style="text-align: center;">7 (7 voulu)</td>
+      <td style="text-align: center;">6 (7 voulu)</td>
       <td style="text-align: center;">??</td>
-      <td style="text-align: center;">Spen, Kuro, thomaslah, Odin.AsG, UrtomT, Mentalomane, Pierre</td>
+      <td style="text-align: center;">Kuro, thomaslah, Odin.AsG, UrtomT, Mentalomane, Pierre</td>
       <td style="text-align: center;">Vote des membres de la commu <br><br><strong>3 mois d'ancienneté dans la communauté</td>
     </tr>
     <td style="text-align: center;">Groupe Dark (Life)</td>
@@ -404,9 +404,9 @@
       <ul>
       <li>Se rendre disponible si un membre souhaite ajouter une information à un sujets ou si un auteur souhaite supprimer / modifier son sujet </li>
       </td>
-      <td style="text-align: center;">5</td>
+      <td style="text-align: center;">4</td>
       <td style="text-align: center;">Aucun</td>
-      <td style="text-align: center;">Pierre, Roni, Spen82, XanderTV, RemiGDV</td>
+      <td style="text-align: center;">Pierre, Roni, XanderTV, RemiGDV</td>
       <td style="text-align: center;">Vote des membres de la commu</td>
     </tr>
     <td style="text-align: center;">Gestionnaire VPS</td>
