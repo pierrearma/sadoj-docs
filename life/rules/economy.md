@@ -538,25 +538,82 @@ Une entreprise peut décider d'employer une personne pour une tâche ou pour une
 
 ## 🏦 Crédits
 
-Les banques de l’état proposent des crédits à  la consommation. Les taux sont libres sauf cas particuliers.
-Les crédits contractés se remboursent sur **52 semaines maximum** *(1 an IRL).*
-Le taux d'endettement doit être inférieur à **80% du salaire fixe** hors prime et hors loyers investissements.
-**Pour un crédit supérieur à 10.000$** il est nécessaire d'avoir une adresse *(justifier d’au moins 3 mois)* propriétaire ou locataire.
-**Pour un crédit en dessous de 10.000$** il n'y a pas d’obligation d'avoir une adresse mais limité à deux crédit simultané.
+Les banques de l'État proposent des crédits. Les taux sont libres, sauf cas particuliers.
+
+### Conditions générales
+<table>
+  <thead>
+    <tr>
+      <th>Critère</th>
+      <th>Règle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Durée de remboursement</td>
+      <td><strong>78 semaines maximum</strong></td>
+    </tr>
+    <tr>
+      <td>Taux d'endettement</td>
+      <td>Inférieur à <strong>80% du salaire fixe</strong>, hors primes et hors loyers d'investissements</td>
+    </tr>
+    <tr>
+      <td>Crédit supérieur à 10.000$</td>
+      <td>Adresse obligatoire (propriétaire ou locataire), à justifier depuis <strong>au moins 3 mois</strong></td>
+    </tr>
+    <tr>
+      <td>Crédit inférieur à 10.000$</td>
+      <td>Adresse non obligatoire, mais limité à <strong>2 crédits simultanés</strong></td>
+    </tr>
+  </tbody>
+</table>
 
 ### Crédit immobilier
-
-- Obligation de faire un apport lors de l’achat d’un bien immobilier : **10% particuliers** et **20% - entreprises.**
-- **5% d'intérêt minimum** pour les particulier et pour les entreprises **10% minimum d'intérêts.**
+<table>
+  <thead>
+    <tr>
+      <th>Type de client</th>
+      <th>Apport obligatoire</th>
+      <th>Intérêt minimum</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Particuliers</td>
+      <td>10%</td>
+      <td>5%</td>
+    </tr>
+    <tr>
+      <td>Entreprises</td>
+      <td>20%</td>
+      <td>10%</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Crédit à la consommation ou auto
-
-- Le remboursement doit se faire **sur 25 semaines maximum** (6 mois IRL).
-- Les taux sont de **10% d'intérêt minimum**.
-- Un apport de **10% minimum est obligatoire**.
-
-> [!NOTE]
-> Les entreprises ont la possibilité de demander des crédits sur **78 semaines (18 mois)** au lieu des **52 semaines par défaut.**
+<table>
+  <thead>
+    <tr>
+      <th>Critère</th>
+      <th>Règle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Durée de remboursement</td>
+      <td><strong>25 semaines maximum</strong> (6 mois IRL)</td>
+    </tr>
+    <tr>
+      <td>Intérêt minimum</td>
+      <td>10%</td>
+    </tr>
+    <tr>
+      <td>Apport obligatoire</td>
+      <td>10% minimum</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 💼 Taxes & impôts
 
