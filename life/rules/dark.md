@@ -153,7 +153,8 @@ La conduite doit rester réaliste (pas de Off-Road abusif, pas de "Mario Kart").
 ### 5.1. Vols et trafic de véhicules
 * **Conditions de Vol :**
     * Vol de véhicule PNJ (Carjacking) possible si assez de policiers en service.
-    * **Vol de véhicule Joueur :** Obligation d'avoir un **témoin** à proximité (hors du groupe du voleur) capable de voir le vol. Les vols sans témoins sont interdits (Sanction : restitution du véhicule + retrait de l'argent de la vente).
+    * **Vol de véhicule Joueur/Entreprises :** Obligation d'avoir un **témoin** à proximité (hors du groupe du voleur) capable de voir le vol.
+    * **Vol de véhicule de Secours (Police/Pompier/Medic) :** Obligation d'avoir un **témoin** à proximité (hors du groupe du voleur) capable de voir le vol. Les vols sans témoins sont interdits (Sanction : restitution du véhicule + retrait de l'argent de la vente).
     * **Limites de fréquence :** Maximum **2 vols** subis par semaine pour un particulier/entreprise (Sanction pour le voleur récidiviste sur la même cible). **Exception Concessionnaires :** Limite de 5 véhicules/semaine.
 * **Crochetage :**
     * Interdiction d'utiliser l'option de ciblage pour crocheter des véhicules volés (utiliser les outils vendus en magasin de bricolage).
