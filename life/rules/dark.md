@@ -136,7 +136,7 @@ Certaines actions nécessitent un nombre minimum de policiers en service, indiqu
 - 4 policiers : grosse action criminelle, notamment enlèvement ou prise d’otage.
 - 3 policiers : forcer une ouverture ou effectuer un piratage, notamment portes ou coffres.
 - 2 policiers : voler ou vendre une voiture et son contenu ; arracher une balise.
-- 1 policier : braquer une caisse, commerce PNJ ; vendre de la drogue à un PNJ.
+- 1 policier : braquer une caisse, commerce PNJ/Joueur ; vendre de la drogue à un PNJ.
 
 Exception : actions entre acteurs dark :
 Les actions opposant exclusivement des groupes ou individus issus du milieu criminel peuvent être réalisées sans tenir compte des effectifs minimums de police, à condition qu’elles se déroulent dans des lieux discrets, isolés ou situés en dark zone.
