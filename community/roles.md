@@ -40,9 +40,9 @@
           <li>Accepter les nouveaux membres</li>
         </ul>
       </td>
-      <td style="text-align: center;">6 (7 voulu)</td>
+      <td style="text-align: center;">7 (7 voulu)</td>
       <td style="text-align: center;">Pierre</td>
-      <td style="text-align: center;">Pierre, Dylan51, Valdum, Mentalomane, XanderTV, Roni</td>
+      <td style="text-align: center;">Pierre, Dylan51, Valdum, Mentalomane, XanderTV, Roni, Mr_Lebreton</td>
       <td style="text-align: center;">Vote des membres de la commu <br><br><strong>3 mois d'ancienneté dans la communauté</td>
     </tr>
    <tr>
@@ -236,9 +236,9 @@
           <li>Mise en valeur et promotion de la communauté</li>
         </ul>
       </td>
-      <td style="text-align: center;">6 (7 voulu)</td>
-      <td style="text-align: center;">Noé</td>
-      <td style="text-align: center;">Noé, Salvator Mauro, VeLon, Lorrandmaps, Teddy, Emmanuel</td>
+      <td style="text-align: center;">8</td>
+      <td style="text-align: center;">Anomalia</td>
+      <td style="text-align: center;">Noé, Salvator Mauro, VeLon, Lorrandmaps, Emmanuel, Anomalia, Secours911</td>
       <td style="text-align: center;">Vote des membres de la commu <br><br><strong>3 mois d'ancienneté dans la communauté</td>
     </tr>
     <td style="text-align: center;">Groupe Justice (Life)</td>
@@ -249,9 +249,9 @@
           <li>Traitement des situations juridiques particulières</li>
         </ul>
       </td>
-      <td style="text-align: center;">6 (7 voulu)</td>
+      <td style="text-align: center;">7 (7 voulu)</td>
       <td style="text-align: center;">??</td>
-      <td style="text-align: center;">Kuro, thomaslah, Odin.AsG, UrtomT, Mentalomane, Pierre</td>
+      <td style="text-align: center;">Kuro, thomaslah, Odin.AsG, UrtomT, Mentalomane, Pierre, Yoshi</td>
       <td style="text-align: center;">Vote des membres de la commu <br><br><strong>3 mois d'ancienneté dans la communauté</td>
     </tr>
     <td style="text-align: center;">Groupe Dark (Life)</td>
