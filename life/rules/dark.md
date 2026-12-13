@@ -259,6 +259,11 @@ Fonctionnement similaire au légal avec spécificités :
 Le Pénitencier de BollingBrock est sous la gestion du LSSD, il vous sera demandé de remplir un formulaire fourni par un agent afin d'y inscrire votre passage au moment de votre entrée, ainsi que votre sortie. 
 Les portes sont ouvertes. Cela ne fait pas du Pénitencier une Zone de Non-Droit. Vous êtes dans l'obligation de vous plier aux règles qui vous seront communiquées lors de votre admission par les agents accompagnants. 
 
+## 11. Police scientifique 
+* **Traces et indices récupérés sur un objet dans l'eau :** Les empreintes et l'ADN (sang, etc.) sur un objet retrouvé dans l'océan sont inexploitables. Dans un lac, ils restent exploitables jusqu'à la disparition de l'objet. Les numéros de série restent récupérables dans tous les cas.
+
+> [!ATTENTION] Cette règle ne s'applique pas en cas de flagrant délit entraînant un délai d'intervention court (24h).
+
 > **Rédigé par le groupe dark pour la communauté.**
 >
 > Le groupe dark peut modifier librement ce règlement, mais la communauté peut imposer son désaccord par un vote communautaire.
