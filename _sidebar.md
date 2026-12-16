@@ -20,7 +20,7 @@
     * [Code Électoral](life/rp/electoral_code.md "Code Électoral")
     * [Sénat (loi organique)](life/rp/senate.md "Sénat (loi organique)")
     * [Code pénal](life/rp/penal_code.md "Code pénal")
-    * [Code executif](life/rp/executive_code.md "Code executif")
+    * [Grand Code de San Andreas](life/rp/executive_code.md "Grand Code de San Andreas")
     * [Code de Procédure Pénal](life/rp/criminal_procedure_code.md "Code de Procédure Pénal")
     * [Code de Procédure Civile](life/rp/civil_procedure_code.md "Code de Procédure Civile")
     * [Code de prévention des incendies](life/rp/fire_code.md "Code de prévention des incendies")
