@@ -22,6 +22,7 @@
     * [Code pénal](life/rp/penal_code.md "Code pénal")
     * [Grand Code de San Andreas](life/rp/executive_code.md "Grand Code de San Andreas")
     * [Code de Procédure Pénal](life/rp/criminal_procedure_code.md "Code de Procédure Pénal")
+    * [Code de Procédure Administrative](life/rp/administrative_procedure_code.md "Code de Procédure Administrative")
     * [Code de Procédure Civile](life/rp/civil_procedure_code.md "Code de Procédure Civile")
     * [Code de prévention des incendies](life/rp/fire_code.md "Code de prévention des incendies")
     * [Code sociétés de sécurité privée](life/rp/private_security.md "Code sociétés de sécurité privée")
