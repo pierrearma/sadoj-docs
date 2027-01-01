@@ -9,8 +9,6 @@ Autrement, il vous sera possible de faire du `braconnage`, attention, cela est `
 
 
 ## Fonctionnement
-
-> [!ATTENTION] Un certain nombre de policiers est nécessaire pour pouvoir chasser librement. 
  
 Il vous est possible de chasser, le fonctionnement est plutôt simple. 
 Il vous suffira de tirer sur différents animaux. Une fois l’animal abattu, vous pourrez, en regardant l’animal via `alt`, le dépecer. 
